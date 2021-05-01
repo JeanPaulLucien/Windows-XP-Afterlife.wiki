@@ -1,0 +1,23 @@
+Web Browser
+
+The latest version:
+    Google Chrome 49
+    Opera 36 for XP и Vista
+    FireFox 52.9.0 esr от мая 2017 года
+    Yandex Browser v17.4.1.919
+    Safari v5.1.7
+    Internet Explorer v8
+    Cromium v49.0.2623.112
+
+MyPal
+Issues: 
+github.com/password_reset
+
+Yandex Browser
+Bad case for you. Tabs don't work correctly and Yandex.Market.
+
+Seamonkey
+Issues: Unable to setup a filters on https://market.yandex.ru 
+github.com/password_reset
+market.yandex.ru
+
